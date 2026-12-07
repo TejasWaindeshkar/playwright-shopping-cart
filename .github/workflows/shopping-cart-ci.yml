@@ -1,0 +1,48 @@
+name: Shopping Cart Playwright & Cucumber CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  e2e-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install root dependencies and Playwright Chromium
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: Run Playwright shopping cart UI test
+        env:
+          CI: true
+        run: npx playwright test tests/shopping-cart/add-single-product.spec.js --project=chromium
+
+      - name: Install Cucumber suite dependencies and run scenarios
+        working-directory: ./tests
+        run: |
+          npm ci
+          npm test
+
+      - name: Upload Playwright and Cucumber reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shopping-cart-test-reports
+          path: |
+            playwright-report/
+            test-results/
+            tests/reports/
+          retention-days: 14
