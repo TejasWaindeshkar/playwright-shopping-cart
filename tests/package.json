@@ -1,0 +1,15 @@
+{
+  "name": "shopping-cart-cucumber-tests",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "setup": "npm install && npx playwright install chrome",
+    "test": "node run-cucumber.js",
+    "test:playwright": "cross-env PLAYWRIGHT_HTML_OUTPUT_DIR=reports/playwright playwright test --config ../playwright.config.js --project=chromium shopping-cart/add-single-product.spec.js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.65.2",
+    "cross-env": "^7.0.3"
+  }
+}

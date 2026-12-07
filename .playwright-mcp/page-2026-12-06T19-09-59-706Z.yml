@@ -1,0 +1,175 @@
+- generic [ref=e21]:
+  - banner [ref=e22]:
+    - img "logo" [ref=e23] [cursor=pointer]
+    - paragraph [ref=e24] [cursor=pointer]: Scripted QA
+    - button "Sign Out" [ref=e25] [cursor=pointer]
+  - generic [ref=e26]:
+    - complementary [ref=e27]:
+      - heading "Categories" [level=2] [ref=e28]
+      - list [ref=e29]:
+        - listitem [ref=e30]:
+          - link "Table" [ref=e31] [cursor=pointer]:
+            - /url: /webTable
+        - listitem [ref=e32]:
+          - link "Dropdown" [ref=e33] [cursor=pointer]:
+            - /url: /dropDown
+        - listitem [ref=e34]:
+          - link "Alerts & Windows" [ref=e35] [cursor=pointer]:
+            - /url: /alertsAndWindows
+        - listitem [ref=e36]:
+          - link "Frame" [ref=e37] [cursor=pointer]:
+            - /url: /frame
+        - listitem [ref=e38]:
+          - link "Form" [ref=e39] [cursor=pointer]:
+            - /url: /form
+        - listitem [ref=e40]:
+          - link "Calender" [ref=e41] [cursor=pointer]:
+            - /url: /calender
+        - listitem [ref=e42]:
+          - link "Mouse Actions" [ref=e43] [cursor=pointer]:
+            - /url: /mouseActions
+        - listitem [ref=e44]:
+          - link "Shopping" [ref=e45] [cursor=pointer]:
+            - /url: /shopping
+    - generic [ref=e282]:
+      - generic [ref=e283]:
+        - heading "Products" [level=1] [ref=e284]
+        - 'button "Checkout Items: 1" [ref=e285] [cursor=pointer]':
+          - generic [ref=e286]: "Checkout Items:"
+          - generic [ref=e287]: "1"
+      - generic [ref=e288]:
+        - textbox "Search products..." [ref=e290]
+        - combobox [ref=e292] [cursor=pointer]:
+          - option "All Categories" [selected]
+          - option "electronics"
+          - option "Fruits"
+          - option "Vegitables"
+          - option "Sports & Fitness"
+        - combobox [ref=e294] [cursor=pointer]:
+          - option "All Prices" [selected]
+          - option "Under $25"
+          - option "$25 to $50"
+          - option "$50 to $100"
+          - option "$100 to $500"
+          - option "Over $500"
+      - generic [ref=e295]:
+        - generic [ref=e296]:
+          - generic [ref=e297]:
+            - img "Laptop" [ref=e298]
+            - generic [ref=e299]: electronics
+          - generic [ref=e300]: Laptop
+          - generic [ref=e301]:
+            - generic [ref=e302]: $1000
+            - button "Add to Cart (1)" [ref=e303] [cursor=pointer]
+        - generic [ref=e304]:
+          - generic [ref=e305]:
+            - img "Mobile" [ref=e306]
+            - generic [ref=e307]: electronics
+          - generic [ref=e308]: Mobile
+          - generic [ref=e309]:
+            - generic [ref=e310]: $1500
+            - button "Add to Cart" [ref=e311] [cursor=pointer]
+        - generic [ref=e312]:
+          - generic [ref=e313]:
+            - img "Headphones" [ref=e314]
+            - generic [ref=e315]: electronics
+          - generic [ref=e316]: Headphones
+          - generic [ref=e317]:
+            - generic [ref=e318]: $200
+            - button "Add to Cart" [ref=e319] [cursor=pointer]
+        - generic [ref=e320]:
+          - generic [ref=e321]:
+            - img "Microwave Oven" [ref=e322]
+            - generic [ref=e323]: electronics
+          - generic [ref=e324]: Microwave Oven
+          - generic [ref=e325]:
+            - generic [ref=e326]: $290
+            - button "Add to Cart" [ref=e327] [cursor=pointer]
+        - generic [ref=e328]:
+          - generic [ref=e329]:
+            - img "Refrigerator" [ref=e330]
+            - generic [ref=e331]: electronics
+          - generic [ref=e332]: Refrigerator
+          - generic [ref=e333]:
+            - generic [ref=e334]: $888
+            - button "Add to Cart" [ref=e335] [cursor=pointer]
+        - generic [ref=e336]:
+          - generic [ref=e337]:
+            - img "Smartwatch" [ref=e338]
+            - generic [ref=e339]: electronics
+          - generic [ref=e340]: Smartwatch
+          - generic [ref=e341]:
+            - generic [ref=e342]: $499
+            - button "Add to Cart" [ref=e343] [cursor=pointer]
+        - generic [ref=e344]:
+          - generic [ref=e345]:
+            - img "Mango" [ref=e346]
+            - generic [ref=e347]: Fruits
+          - generic [ref=e348]: Mango
+          - generic [ref=e349]:
+            - generic [ref=e350]: $1
+            - button "Add to Cart" [ref=e351] [cursor=pointer]
+        - generic [ref=e352]:
+          - generic [ref=e353]:
+            - img "Apple" [ref=e354]
+            - generic [ref=e355]: Fruits
+          - generic [ref=e356]: Apple
+          - generic [ref=e357]:
+            - generic [ref=e358]: $2.2
+            - button "Add to Cart" [ref=e359] [cursor=pointer]
+        - generic [ref=e360]:
+          - generic [ref=e361]:
+            - img "Dragon Fruit" [ref=e362]
+            - generic [ref=e363]: Fruits
+          - generic [ref=e364]: Dragon Fruit
+          - generic [ref=e365]:
+            - generic [ref=e366]: $5
+            - button "Add to Cart" [ref=e367] [cursor=pointer]
+        - generic [ref=e368]:
+          - generic [ref=e369]:
+            - img "Cauliflower" [ref=e370]
+            - generic [ref=e371]: Vegitables
+          - generic [ref=e372]: Cauliflower
+          - generic [ref=e373]:
+            - generic [ref=e374]: $0.8
+            - button "Add to Cart" [ref=e375] [cursor=pointer]
+        - generic [ref=e376]:
+          - generic [ref=e377]:
+            - img "Eggplant" [ref=e378]
+            - generic [ref=e379]: Vegitables
+          - generic [ref=e380]: Eggplant
+          - generic [ref=e381]:
+            - generic [ref=e382]: $0.5
+            - button "Add to Cart" [ref=e383] [cursor=pointer]
+        - generic [ref=e384]:
+          - generic [ref=e385]:
+            - img "Treadmill" [ref=e386]
+            - generic [ref=e387]: Sports & Fitness
+          - generic [ref=e388]: Treadmill
+          - generic [ref=e389]:
+            - generic [ref=e390]: $899
+            - button "Add to Cart" [ref=e391] [cursor=pointer]
+        - generic [ref=e392]:
+          - generic [ref=e393]:
+            - img "Football" [ref=e394]
+            - generic [ref=e395]: Sports & Fitness
+          - generic [ref=e396]: Football
+          - generic [ref=e397]:
+            - generic [ref=e398]: $99.99
+            - button "Add to Cart" [ref=e399] [cursor=pointer]
+        - generic [ref=e400]:
+          - generic [ref=e401]:
+            - img "Dumbbell" [ref=e402]
+            - generic [ref=e403]: Sports & Fitness
+          - generic [ref=e404]: Dumbbell
+          - generic [ref=e405]:
+            - generic [ref=e406]: $489
+            - button "Add to Cart" [ref=e407] [cursor=pointer]
+        - generic [ref=e408]:
+          - generic [ref=e409]:
+            - img "Bat" [ref=e410]
+            - generic [ref=e411]: Sports & Fitness
+          - generic [ref=e412]: Bat
+          - generic [ref=e413]:
+            - generic [ref=e414]: $649
+            - button "Add to Cart" [ref=e415] [cursor=pointer]

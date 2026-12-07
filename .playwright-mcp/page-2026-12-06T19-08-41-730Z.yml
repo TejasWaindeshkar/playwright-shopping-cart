@@ -1,0 +1,66 @@
+- generic [ref=e21]:
+  - banner [ref=e22]:
+    - img "logo" [ref=e23] [cursor=pointer]
+    - paragraph [ref=e24] [cursor=pointer]: Scripted QA
+    - button "Sign Out" [ref=e25] [cursor=pointer]
+  - generic [ref=e26]:
+    - complementary [ref=e27]:
+      - heading "Categories" [level=2] [ref=e28]
+      - list [ref=e29]:
+        - listitem [ref=e30]:
+          - link "Table" [ref=e31] [cursor=pointer]:
+            - /url: /webTable
+        - listitem [ref=e32]:
+          - link "Dropdown" [ref=e33] [cursor=pointer]:
+            - /url: /dropDown
+        - listitem [ref=e34]:
+          - link "Alerts & Windows" [ref=e35] [cursor=pointer]:
+            - /url: /alertsAndWindows
+        - listitem [ref=e36]:
+          - link "Frame" [ref=e37] [cursor=pointer]:
+            - /url: /frame
+        - listitem [ref=e38]:
+          - link "Form" [ref=e39] [cursor=pointer]:
+            - /url: /form
+        - listitem [ref=e40]:
+          - link "Calender" [ref=e41] [cursor=pointer]:
+            - /url: /calender
+        - listitem [ref=e42]:
+          - link "Mouse Actions" [ref=e43] [cursor=pointer]:
+            - /url: /mouseActions
+        - listitem [ref=e44]:
+          - link "Shopping" [ref=e45] [cursor=pointer]:
+            - /url: /shopping
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - heading "Welcome back, Automation Engineer! 👋" [level=1] [ref=e49]
+        - paragraph [ref=e50]: Ready to sharpen your automation skills? Practice real-world test automation scenarios, build reliable test cases, and learn best practices for creating fast, maintainable, and stable automation suites.
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "Automation Best Practices" [level=2] [ref=e56]
+          - generic [ref=e57]: 6 Guidelines
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - generic [ref=e60]: Test Design
+            - heading "Write Atomic & Independent Tests" [level=3] [ref=e67]
+            - paragraph [ref=e68]: Each test should focus on a single feature and be able to run independently in any order without relying on previous test state.
+          - generic [ref=e69]:
+            - generic [ref=e70]: Performance
+            - heading "Avoid Static Waits (Sleeps)" [level=3] [ref=e76]
+            - paragraph [ref=e77]: Replace hardcoded timeouts like sleep(5000) with dynamic or explicit waits (e.g., waitForSelector) to make suites faster and less flaky.
+          - generic [ref=e78]:
+            - generic [ref=e79]: Stability
+            - heading "Use Resilient Element Selectors" [level=3] [ref=e86]
+            - paragraph [ref=e87]: Avoid fragile XPaths or dynamic class names. Prefer dedicated test attributes like data-testid or user-visible roles (ARIA).
+          - generic [ref=e88]:
+            - generic [ref=e89]: Maintainability
+            - heading "Adopt Design Patterns (e.g. POM)" [level=3] [ref=e96]
+            - paragraph [ref=e97]: Use patterns like Page Object Model (POM) or Component Objects to decouple UI selectors from your actual test assertions.
+          - generic [ref=e98]:
+            - generic [ref=e99]: DevOps
+            - heading "Integrate Early in CI/CD Pipelines" [level=3] [ref=e106]
+            - paragraph [ref=e107]: Run automated smoke tests on every Pull Request. Catch bugs early before they reach staging or production environments.
+          - generic [ref=e108]:
+            - generic [ref=e109]: Quality
+            - heading "Treat Test Code like Production Code" [level=3] [ref=e115]
+            - paragraph [ref=e116]: Apply code reviews, DRY principles, and regular refactoring to your test scripts to keep your test codebase clean and sustainable.

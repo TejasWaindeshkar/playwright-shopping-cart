@@ -1,0 +1,65 @@
+- generic [ref=e21]:
+  - banner [ref=e22]:
+    - img "logo" [ref=e23] [cursor=pointer]
+    - paragraph [ref=e24] [cursor=pointer]: Scripted QA
+    - button "Sign Out" [ref=e25] [cursor=pointer]
+  - generic [ref=e26]:
+    - complementary [ref=e27]:
+      - heading "Categories" [level=2] [ref=e28]
+      - list [ref=e29]:
+        - listitem [ref=e30]:
+          - link "Table" [ref=e31] [cursor=pointer]:
+            - /url: /webTable
+        - listitem [ref=e32]:
+          - link "Dropdown" [ref=e33] [cursor=pointer]:
+            - /url: /dropDown
+        - listitem [ref=e34]:
+          - link "Alerts & Windows" [ref=e35] [cursor=pointer]:
+            - /url: /alertsAndWindows
+        - listitem [ref=e36]:
+          - link "Frame" [ref=e37] [cursor=pointer]:
+            - /url: /frame
+        - listitem [ref=e38]:
+          - link "Form" [ref=e39] [cursor=pointer]:
+            - /url: /form
+        - listitem [ref=e40]:
+          - link "Calender" [ref=e41] [cursor=pointer]:
+            - /url: /calender
+        - listitem [ref=e42]:
+          - link "Mouse Actions" [ref=e43] [cursor=pointer]:
+            - /url: /mouseActions
+        - listitem [ref=e44]:
+          - link "Shopping" [ref=e45] [cursor=pointer]:
+            - /url: /shopping
+    - generic [ref=e586]:
+      - generic [ref=e587]:
+        - heading "🧾 Bill" [level=1] [ref=e588]
+        - generic [ref=e589]:
+          - button "Clear Cart" [ref=e590]
+          - button "Back to Shopping" [ref=e591]
+      - generic [ref=e592]:
+        - generic [ref=e593]: Item
+        - generic [ref=e594]: Price
+        - generic [ref=e595]: Qty
+        - generic [ref=e596]: Total
+      - generic [ref=e597]:
+        - generic [ref=e598]:
+          - generic [ref=e599]:
+            - img "Laptop" [ref=e600]
+            - generic [ref=e601]: Laptop
+          - generic [ref=e602]:
+            - generic [ref=e603]: $1000.00
+            - generic [ref=e605]: x1
+            - generic [ref=e607]: $1000.00
+        - generic [ref=e608]:
+          - generic [ref=e609]:
+            - img "Mango" [ref=e610]
+            - generic [ref=e611]: Mango
+          - generic [ref=e612]:
+            - generic [ref=e613]: $1.00
+            - generic [ref=e615]: x1
+            - generic [ref=e617]: $1.00
+      - generic [ref=e618]:
+        - generic [ref=e619]: Grand Total
+        - generic [ref=e620]: $1001.00
+      - button "Place Order" [ref=e621] [cursor=pointer]

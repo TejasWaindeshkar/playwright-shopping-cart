@@ -1,0 +1,56 @@
+- generic [ref=e21]:
+  - banner [ref=e22]:
+    - img "logo" [ref=e23] [cursor=pointer]
+    - paragraph [ref=e24] [cursor=pointer]: Scripted QA
+    - button "Sign Out" [ref=e25] [cursor=pointer]
+  - generic [ref=e26]:
+    - complementary [ref=e27]:
+      - heading "Categories" [level=2] [ref=e28]
+      - list [ref=e29]:
+        - listitem [ref=e30]:
+          - link "Table" [ref=e31] [cursor=pointer]:
+            - /url: /webTable
+        - listitem [ref=e32]:
+          - link "Dropdown" [ref=e33] [cursor=pointer]:
+            - /url: /dropDown
+        - listitem [ref=e34]:
+          - link "Alerts & Windows" [ref=e35] [cursor=pointer]:
+            - /url: /alertsAndWindows
+        - listitem [ref=e36]:
+          - link "Frame" [ref=e37] [cursor=pointer]:
+            - /url: /frame
+        - listitem [ref=e38]:
+          - link "Form" [ref=e39] [cursor=pointer]:
+            - /url: /form
+        - listitem [ref=e40]:
+          - link "Calender" [ref=e41] [cursor=pointer]:
+            - /url: /calender
+        - listitem [ref=e42]:
+          - link "Mouse Actions" [ref=e43] [cursor=pointer]:
+            - /url: /mouseActions
+        - listitem [ref=e44]:
+          - link "Shopping" [ref=e45] [cursor=pointer]:
+            - /url: /shopping
+    - generic [ref=e255]:
+      - generic [ref=e256]:
+        - heading "🧾 Bill" [level=1] [ref=e257]
+        - generic [ref=e258]:
+          - button "Clear Cart" [ref=e259]
+          - button "Back to Shopping" [ref=e260]
+      - generic [ref=e261]:
+        - generic [ref=e262]: Item
+        - generic [ref=e263]: Price
+        - generic [ref=e264]: Qty
+        - generic [ref=e265]: Total
+      - generic [ref=e267]:
+        - generic [ref=e268]:
+          - img "Laptop" [ref=e269]
+          - generic [ref=e270]: Laptop
+        - generic [ref=e271]:
+          - generic [ref=e272]: $1000.00
+          - generic [ref=e274]: x1
+          - generic [ref=e276]: $1000.00
+      - generic [ref=e277]:
+        - generic [ref=e278]: Grand Total
+        - generic [ref=e279]: $1000.00
+      - button "Place Order" [ref=e280] [cursor=pointer]
